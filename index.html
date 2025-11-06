@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - HTML Assignment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #777;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        form {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Chris Opoku</h1>
+        
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                Hello! My name is <b>Chris Opoku</b>, and I'm passionate about web development and technology. 
+                I'm currently learning HTML, CSS, and JavaScript to build amazing websites and web applications. 
+                I believe that <i>continuous learning</i> is the key to success in the tech industry.
+            </p>
+            <p>
+                In my free time, I enjoy reading tech blogs, working on personal projects, and exploring new 
+                programming languages. My goal is to become a <u>full-stack developer</u> and contribute to 
+                innovative projects that make a positive impact on people's lives.
+            </p>
+        </section>
+
+        <section>
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Web Development</li>
+                <li>Reading Technology Blogs</li>
+                <li>Playing Video Games</li>
+                <li>Photography</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Learning Journey</h2>
+            <h3>Current Focus Areas</h3>
+            <ol>
+                <li>Mastering HTML5 and CSS3</li>
+                <li>Learning JavaScript Fundamentals</li>
+                <li>Understanding Responsive Web Design</li>
+                <li>Building Portfolio Projects</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Favorite Resources</h2>
+            <p>
+                One of my favorite places to learn web development is 
+                <a href="https://www.youtube.com" target="_blank">YouTube</a>, 
+                where I can find excellent tutorials and coding walkthroughs. 
+                I also enjoy visiting <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a> 
+                for comprehensive documentation.
+            </p>
+        </section>
+
+        <section>
+            <h2>My Photo</h2>
+            <img src="" 
+                 alt="Profile picture representing a developer" 
+                 title="Aspiring Developer">
+        </section>
+
+        <section>
+            <h2>Weekly Schedule</h2>
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Morning</th>
+                    <th>Afternoon</th>
+                    <th>Evening</th>
+                </tr>
+                <tr>
+                    <td><b>Monday</b></td>
+                    <td>HTML Practice</td>
+                    <td>CSS Styling</td>
+                    <td>Project Work</td>
+                </tr>
+                <tr>
+                    <td><b>Tuesday</b></td>
+                    <td>JavaScript Basics</td>
+                    <td>Code Review</td>
+                    <td>Reading</td>
+                </tr>
+                <tr>
+                    <td><b>Wednesday</b></td>
+                    <td>Git Practice</td>
+                    <td>Building Projects</td>
+                    <td>Online Courses</td>
+                </tr>
+                <tr>
+                    <td><b>Thursday</b></td>
+                    <td>CSS Advanced</td>
+                    <td>Responsive Design</td>
+                    <td>Portfolio Updates</td>
+                </tr>
+                <tr>
+                    <td><b>Friday</b></td>
+                    <td>JavaScript Projects</td>
+                    <td>Code Challenges</td>
+                    <td>Weekend Planning</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Contact Me</h2>
+            <form>
+                <label for="name"><b>Name:</b></label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email"><b>Email:</b></label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message"><b>Message:</b></label>
+                <textarea id="message" name="message" rows="5" placeholder="Enter your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </div>
+</body>
+</html>
+
